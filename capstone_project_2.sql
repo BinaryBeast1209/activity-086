@@ -1,0 +1,1 @@
+SELECT DISTINCT column1 FROM table_name WHERE column2 LIKE '%pattern%' ORDER BY column3 ASC;
